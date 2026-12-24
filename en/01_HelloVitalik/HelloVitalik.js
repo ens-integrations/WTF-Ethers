@@ -1,7 +1,7 @@
 // Import the ethers package
 const { ethers } = require("ethers");
 // playcode's free version cannot install ethers, use this command to import the package from the internet (comment out the line above)
-// import { ethers } from "https://cdnjs.cloudflare.com/ajax/libs/ethers/6.2.3/ethers.js";
+// import { ethers } from "https://cdn.jsdelivr.net/npm/ethers@6.17.0/dist/ethers.min.js";
 
 // Connect to the Ethereum network using any desired provider (e.g INFURA or ALCHEMY) 
 // const provider = new ethers.JsonRpcProvider();

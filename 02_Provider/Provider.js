@@ -1,7 +1,7 @@
 // 导入ethers包
 import { ethers } from "ethers";
 // playcode免费版不能安装ethers，用这条命令，需要从网络上import包（把上面这行注释掉）
-// import { ethers } from "https://cdn-cors.ethers.io/lib/ethers-5.6.9.esm.min.js";
+// import { ethers } from "https://cdn.jsdelivr.net/npm/ethers@6.17.0/dist/ethers.min.js";
 
 // 利用公共rpc节点连接以太坊网络
 // 可以在 https://chainlist.org 上找到

@@ -1,7 +1,7 @@
 // Import the ethers package
 const { ethers } require "ethers";
 // For the free version of playcode that cannot install ethers, use this command to import the package from the web (comment out the line above)
-// import { ethers } from "https://cdn-cors.ethers.io/lib/ethers-5.6.9.esm.min.js";
+// import { ethers } from "https://cdn.jsdelivr.net/npm/ethers@6.17.0/dist/ethers.min.js";
 
 // Connect to the Ethereum network using Infura's RPC node
 // Prepare the Infura API by signing up on app.infura.io
